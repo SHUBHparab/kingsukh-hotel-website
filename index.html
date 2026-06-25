@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kingsukh Guest House | Luxury mountain stay with premium rooms, facilities, and local attractions." />
+    <meta name="keywords" content="Kingsukh Guest House, hotel, guest house, booking, rooms, Uttarakhand, luxury stay" />
+    <meta name="author" content="Kingsukh Guest House" />
+    <title>Kingsukh Guest House | Luxury Comfort in Nature</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-pH3p8I3q0k0MZ+U0HMsI2dhmM6H7+NfRSq9YN8F7zI2eSg6Y0pFQI+ArLyTlwVdFyb3GGKp1G7bX0dF+pz+6mQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="spinner"></div>
+      <p>Preparing your premium retreat...</p>
+    </div>
+
+    <div class="progress-wrap" id="progressWrap"><div class="progress-bar" id="progressBar"></div></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand">
+          <span data-i18n="brand">Kingsukh Guest House</span>
+          <small>Luxury stays near the hills</small>
+        </a>
+        <div class="header-actions">
+          <button class="lang-btn" id="languageToggle" aria-label="Switch language">
+            <span>HI</span>
+            <small>Language</small>
+          </button>
+          <button class="toggle-theme" id="themeToggle" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+            <small>Theme</small>
+          </button>
+          <a class="btn btn-primary header-cta" href="https://wa.link/at5ion" target="_blank" rel="noreferrer">Book</a>
+        </div>
+        <nav class="nav" id="navbar">
+          <a href="#home" data-i18n="navHome">Home</a>
+          <a href="#rooms" data-i18n="navRooms">Rooms</a>
+          <a href="#facilities" data-i18n="navFacilities">Facilities</a>
+          <a href="#gallery" data-i18n="navGallery">Gallery</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="background-video"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <span class="eyebrow" data-i18n="heroEyebrow">Luxury stay in the Himalayan foothills</span>
+          <h1 class="hero-title" data-i18n="heroTitle">Experience Comfort in Nature</h1>
+          <p class="hero-text" data-i18n="heroText">A premium guest house with handcrafted hospitality, cozy rooms, and easy access to Barhanti's scenic hills.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.link/at5ion" target="_blank" rel="noreferrer" data-i18n="heroBook">Book Now</a>
+            <a class="btn btn-secondary" href="#rooms" data-i18n="heroExplore">Explore Rooms</a>
+          </div>
+          <div class="hero-counters">
+            <div>
+              <strong>24+</strong>
+              <span data-i18n="heroRooms">Premium Rooms</span>
+            </div>
+            <div>
+              <strong>95%</strong>
+              <span data-i18n="heroSatisfaction">Guest Satisfaction</span>
+            </div>
+            <div>
+              <strong>10+</strong>
+              <span data-i18n="heroAttractions">Nearby Attractions</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container grid-two">
+          <div class="about-text reveal-left">
+            <span class="section-label" data-i18n="aboutLabel">About Kingsukh Guest House</span>
+            <h2 data-i18n="aboutTitle">Where rustic charm meets modern luxury.</h2>
+            <p data-i18n="aboutText">Located near the scenic hills, Kingsukh Guest House offers warm hospitality, comfortable rooms, and a calm atmosphere for travelers who want the best of both worlds.</p>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <strong>1500+</strong>
+                <p data-i18n="aboutStatGuests">Happy Guests</p>
+              </div>
+              <div class="stat-card">
+                <strong>18</strong>
+                <p data-i18n="aboutStatRooms">Elegant Rooms</p>
+              </div>
+              <div class="stat-card">
+                <strong>7</strong>
+                <p data-i18n="aboutStatYears">Years of Service</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-images reveal-right">
+            <div class="image-grid">
+              <img src="images/out.jpg" alt="Guest house exterior" loading="lazy" />
+              <img src="images/small.jpg" alt="Room interior" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="rooms section" id="rooms">
+        <div class="container section-head">
+          <span class="section-label" data-i18n="roomsLabel">Featured Rooms</span>
+          <h2 data-i18n="roomsTitle">Stay in thoughtfully curated spaces.</h2>
+          <p data-i18n="roomsText">Each room blends sophisticated design with eco-inspired comfort, ensuring a peaceful retreat after every adventure.</p>
+        </div>
+        <div class="room-slider" id="roomSlider">
+          <article class="room-card reveal-up">
+            <img src="images/room-1.jpg" alt="Cozy Haven Room" loading="lazy" />
+            <div class="room-content">
+              <span class="room-type">Cozy Haven Room</span>
+              <h3>Mountain View Suite</h3>
+              <p>Spacious accommodation with private balcony, natural textures, and premium amenities.</p>
+              <div class="room-meta">
+                <span><i class="fa-solid fa-indian-rupee-sign"></i> 1999 / night</span>
+                <span>4.9 <i class="fa-solid fa-star"></i></span>
+              </div>
+              <div class="amenities">
+                <span>WiFi</span>
+                <span>AC</span>
+                <span>Breakfast</span>
+              </div>
+              <a class="btn btn-outline" href="#booking">Book</a>
+            </div>
+          </article>
+          <article class="room-card reveal-up">
+            <img src="images/large.jpg" alt="Spacious Serenity Suite" loading="lazy" />
+            <div class="room-content">
+              <span class="room-type">Spacious Suite</span>
+              <h3>Heritage Retreat</h3>
+              <p>Elegantly designed for couples and families, blending comfort with authentic local charm.</p>
+              <div class="room-meta">
+                <span><i class="fa-solid fa-indian-rupee-sign"></i> 1599 / night</span>
+                <span>4.8 <i class="fa-solid fa-star"></i></span>
+              </div>
+              <div class="amenities">
+                <span>TV</span>
+                <span>Hot Water</span>
+                <span>Room Service</span>
+              </div>
+              <a class="btn btn-outline" href="#booking">Book</a>
+            </div>
+          </article>
+          <article class="room-card reveal-up">
+            <img src="images/small.jpg" alt="Garden Retreat" loading="lazy" />
+            <div class="room-content">
+              <span class="room-type">Family Villa</span>
+              <h3>Garden Retreat</h3>
+              <p>Private outdoor seating, bright interiors, and an inviting atmosphere for every guest.</p>
+              <div class="room-meta">
+                <span><i class="fa-solid fa-indian-rupee-sign"></i> 2499 / night</span>
+                <span>4.9 <i class="fa-solid fa-star"></i></span>
+              </div>
+              <div class="amenities">
+                <span>Parking</span>
+                <span>Garden</span>
+                <span>Breakfast</span>
+              </div>
+              <a class="btn btn-outline" href="#booking">Book</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="facilities section" id="facilities">
+        <div class="container section-head">
+          <span class="section-label" data-i18n="facilitiesLabel">Facilities</span>
+          <h2 data-i18n="facilitiesTitle">Every stay includes curated conveniences.</h2>
+        </div>
+        <div class="icon-grid">
+          <div class="icon-card reveal-up"><i class="fa-solid fa-wifi"></i><h3>Free WiFi</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-car-side"></i><h3>Parking</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-utensils"></i><h3>Restaurant</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-snowflake"></i><h3>Air Conditioning</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-tv"></i><h3>TV</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-temperature-high"></i><h3>Hot Water</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-seedling"></i><h3>Garden</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-bolt"></i><h3>Power Backup</h3></div>
+          <div class="icon-card reveal-up"><i class="fa-solid fa-concierge-bell"></i><h3>Room Service</h3></div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="container section-head">
+          <span class="section-label" data-i18n="galleryLabel">Gallery</span>
+          <h2 data-i18n="galleryTitle">Moments from your stay.</h2>
+          <p data-i18n="galleryText">Discover the guest house through photographs, from comforting rooms to vibrant outdoor experiences.</p>
+          <div class="gallery-filters" id="galleryFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="rooms">Rooms</button>
+            <button class="filter-btn" data-filter="dining">Dining</button>
+            <button class="filter-btn" data-filter="garden">Garden</button>
+          </div>
+        </div>
+        <div class="masonry-grid">
+          <button class="gallery-item" data-category="rooms" aria-label="Open image" style="background-image:url('images/gallery-1.jpg');" data-full="images/gallery-1.jpg"></button>
+          <button class="gallery-item" data-category="rooms" aria-label="Open image" style="background-image:url('images/large.jpg');" data-full="images/large.jpg"></button>
+          <button class="gallery-item" data-category="garden" aria-label="Open image" style="background-image:url('images/tour-preview.jpg');" data-full="images/tour-preview.jpg"></button>
+          <button class="gallery-item" data-category="rooms" aria-label="Open image" style="background-image:url('images/room-1.jpg');" data-full="images/room-1.jpg"></button>
+          <button class="gallery-item" data-category="dining" aria-label="Open image" style="background-image:url('images/gallery-2.jpg');" data-full="images/gallery-2.jpg"></button>
+          <button class="gallery-item" data-category="garden" aria-label="Open image" style="background-image:url('images/out.jpg');" data-full="images/out.jpg"></button>
+        </div>
+      </section>
+
+      <section class="attractions section" id="attractions">
+        <div class="container section-head">
+          <span class="section-label" data-i18n="attractionsLabel">Nearby Attractions</span>
+          <h2 data-i18n="attractionsTitle">Explore the local journey.</h2>
+        </div>
+        <div class="attraction-grid">
+          <article class="attraction-card reveal-left">
+            <img src="images/attraction-1.jpg" alt="Forest trail" loading="lazy" />
+            <div>
+              <h3>Scenic Hill Trail</h3>
+              <p>2 km from the guest house, perfect for sunrise walks and quiet reflection.</p>
+              <span>Distance: 2 km</span>
+              <a class="chip" href="https://www.google.com/maps" target="_blank" rel="noreferrer">View on Map</a>
+            </div>
+          </article>
+          <article class="attraction-card reveal-up">
+            <img src="images/attraction-2.jpg" alt="Local market" loading="lazy" />
+            <div>
+              <h3>Local Market</h3>
+              <p>Discover handcrafted souvenirs, regional snacks, and cultural experiences.</p>
+              <span>Distance: 1.5 km</span>
+              <a class="chip" href="https://www.google.com/maps" target="_blank" rel="noreferrer">View on Map</a>
+            </div>
+          </article>
+          <article class="attraction-card reveal-right">
+            <img src="images/attraction-3.jpg" alt="Temple" loading="lazy" />
+            <div>
+              <h3>Heritage Temple</h3>
+              <p>Ancient architecture and peaceful surroundings within easy reach of every guest.</p>
+              <span>Distance: 3 km</span>
+              <a class="chip" href="https://www.google.com/maps" target="_blank" rel="noreferrer">View on Map</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="why-choose section" id="whychoose">
+        <div class="container section-head">
+          <span class="section-label" data-i18n="whyLabel">Why Choose Us</span>
+          <h2 data-i18n="whyTitle">Designed for unforgettable stays.</h2>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card reveal-left"><i class="fa-solid fa-check"></i><h3>Trusted Hospitality</h3><p>Years of caring service with trusted guest reviews and reliable comfort.</p></div>
+          <div class="feature-card reveal-up"><i class="fa-solid fa-clock"></i><h3>Flexible Check-in</h3><p>Simple arrival and departure processes for stress-free planning.</p></div>
+          <div class="feature-card reveal-right"><i class="fa-solid fa-heart"></i><h3>Local Experiences</h3><p>Recommendations and guided insights into nearby attractions and culture.</p></div>
+        </div>
+        <div class="counters reveal-up">
+          <div><strong data-target="1200">0</strong><span>Bookings</span></div>
+          <div><strong data-target="900">0</strong><span>5-star reviews</span></div>
+          <div><strong data-target="32">0</strong><span>Local tours</span></div>
+        </div>
+      </section>
+
+      <section class="booking-cta section" id="booking">
+        <div class="container booking-banner reveal-up">
+          <div>
+            <span data-i18n="bookingLabel">Book Your Stay Today</span>
+            <h2 data-i18n="bookingTitle">Reserve your premium room at Kingsukh Guest House.</h2>
+            <p data-i18n="bookingText">Enjoy personalized support, easy booking, and a luxurious experience crafted especially for you.</p>
+            <a class="btn btn-primary" href="#contact" data-i18n="bookingButton">Reserve Now</a>
+          </div>
+          <div class="booking-card glass">
+            <h3>Quick Booking</h3>
+            <form id="bookingForm">
+              <label>Guest Name<input type="text" name="name" required placeholder="Your name" /></label>
+              <label>Email<input type="email" name="email" required placeholder="you@example.com" /></label>
+              <label>Check-in<input type="date" name="checkin" required /></label>
+              <label>Check-out<input type="date" name="checkout" required /></label>
+              <label>Room Type<select name="roomType"><option>Mountain View Suite</option><option>Heritage Retreat</option><option>Garden Retreat</option></select></label>
+              <button class="btn btn-secondary" type="submit">Confirm Availability</button>
+            </form>
+            <div class="calendar">
+              <span>Availability Calendar</span>
+              <div class="calendar-grid" id="availabilityCalendar"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container grid-two contact-grid">
+          <div class="contact-info reveal-left">
+            <span class="section-label" data-i18n="contactLabel">Contact</span>
+            <h2 data-i18n="contactTitle">Reach out to plan your stay.</h2>
+            <p data-i18n="contactText">Whether you want to book a room, ask about local tours, or request a custom itinerary, we're here to help.</p>
+            <ul class="info-list">
+              <li><i class="fa-solid fa-phone"></i><strong>Phone</strong><span>+91 9007062180</span></li>
+              <li><i class="fa-solid fa-envelope"></i><strong>Email</strong><span>kkghosh0099@gmail.com</span></li>
+              <li><i class="fa-solid fa-location-dot"></i><strong>Address</strong><span>Beside Barshal Water Tank, Manpur, Barhanti, West Bengal 723156</span></li>
+            </ul>
+            <div class="social-links">
+              <a href="https://www.instagram.com/kingsukhguesthouse/" target="_blank" rel="noreferrer"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://wa.link/at5ion" target="_blank" rel="noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <div class="weather-card glass" id="weatherCard">
+              <span>Weather in West Bengal</span>
+              <div class="weather-content">
+                <strong class="temp">--°C</strong>
+                <p class="weather-desc">Loading...</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form glass reveal-right">
+            <form id="contactForm">
+              <label>Name<input type="text" name="name" required placeholder="Your name" /></label>
+              <label>Email<input type="email" name="email" required placeholder="Your email" /></label>
+              <label>Message<textarea name="message" rows="5" required placeholder="How can we help?"></textarea></label>
+              <button class="btn btn-primary" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+        <div class="map-frame">
+          <iframe src="https://www.google.com/maps?q=Beside+Barshal+Water+Tank,+Manpur,+Barhanti,+West+Bengal+723156&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+    </main>
+
+    <button class="back-to-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <div class="chatbot" id="chatbot">
+      <button class="chatbot-toggle" id="chatToggle" aria-label="Open chatbot"><i class="fa-solid fa-comments"></i></button>
+      <div class="chatbox hidden" id="chatbox">
+        <div class="chat-header"><h3>Guest Help</h3><button id="closeChat" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="chat-messages" id="chatMessages"></div>
+        <form id="chatForm"><input type="text" name="chat" placeholder="Ask about rooms, booking, or services" required /><button><i class="fa-solid fa-paper-plane"></i></button></form>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Kingsukh Guest House</h3>
+          <p>Premium hospitality near the hills with nature-inspired comforts and warm personalized service.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#rooms">Rooms</a>
+          <a href="#facilities">Facilities</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <a href="mailto:kkghosh0099@gmail.com">Email Support</a>
+          <a href="tel:+919007062180">Call Support</a>
+          <a href="https://wa.link/at5ion" target="_blank" rel="noreferrer">WhatsApp</a>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <p>Get updates on seasonal offers and exclusive stay packages.</p>
+          <form id="newsletterForm"><input type="email" placeholder="Your email" required /><button type="submit"><i class="fa-solid fa-paper-plane"></i></button></form>
+        </div>
+      </div>
+      <p class="footer-note">&copy; 2026 Kingsukh Guest House. Crafted for a modern travel experience.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
